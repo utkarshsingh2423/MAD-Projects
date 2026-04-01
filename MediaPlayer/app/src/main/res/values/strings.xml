@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Media Player</string>
+
+    <!-- Audio Section -->
+    <string name="audio_title">Audio Player</string>
+    <string name="open_file">Open File</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="file_selected">File: %1$s</string>
+
+    <!-- Video Section -->
+    <string name="video_title">Video Stream</string>
+    <string name="enter_url">Enter video URL</string>
+    <string name="open_url">Open URL</string>
+    <string name="url_hint">https://example.com/video.mp4</string>
+
+    <!-- Control Buttons -->
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="restart">Restart</string>
+
+    <!-- Error Messages -->
+    <string name="error_playback">Error playing media</string>
+    <string name="error_file_select">Error selecting file</string>
+    <string name="error_invalid_url">Please enter a valid URL</string>
+    <string name="error_no_file">Please select an audio file first</string>
+    <string name="error_no_url">Please enter a URL first</string>
+</resources>
