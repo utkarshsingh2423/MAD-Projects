@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SensorApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/accelerometer_color</item>
+        <item name="colorPrimaryContainer">#E3F2FD</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">#1565C0</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/light_color</item>
+        <item name="colorSecondaryContainer">#FFF3E0</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnSecondaryContainer">#E65100</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/proximity_color</item>
+        <item name="colorTertiaryContainer">#E8F5E9</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorOnTertiaryContainer">#2E7D32</item>
+
+        <!-- Surface Colors -->
+        <item name="android:colorBackground">#FAFAFA</item>
+        <item name="colorSurface">#FAFAFA</item>
+        <item name="colorSurfaceVariant">#EEEEEE</item>
+        <item name="colorOnSurface">#212121</item>
+        <item name="colorOnSurfaceVariant">#757575</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Navigation Bar -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.SensorApp" parent="Base.Theme.SensorApp" />
+</resources>

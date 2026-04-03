@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Sensor Monitor</string>
+
+    <!-- Sensor Titles -->
+    <string name="accelerometer_title">Accelerometer</string>
+    <string name="light_title">Light Sensor</string>
+    <string name="proximity_title">Proximity Sensor</string>
+
+    <!-- Sensor Status -->
+    <string name="sensor_active">Active</string>
+    <string name="sensor_not_available">Not Available</string>
+
+    <!-- Default Values -->
+    <string name="accelerometer_default">X: 0.00\nY: 0.00\nZ: 0.00</string>
+    <string name="light_default">0.0 lux</string>
+    <string name="proximity_default">0.0 cm</string>
+    <string name="no_data">No Data</string>
+
+    <!-- Value Formats -->
+    <string name="accelerometer_format">X: %1$.2f\nY: %2$.2f\nZ: %3$.2f</string>
+    <string name="light_format">%.1f lux</string>
+    <string name="proximity_format">%.1f cm</string>
+
+    <!-- Icon Descriptions -->
+    <string name="accelerometer_icon_desc">Accelerometer sensor icon</string>
+    <string name="light_icon_desc">Light sensor icon</string>
+    <string name="proximity_icon_desc">Proximity sensor icon</string>
+</resources>

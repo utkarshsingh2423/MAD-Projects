@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Sensor Colors (Material Design) -->
+    <color name="accelerometer_color">#2196F3</color>
+    <color name="light_color">#FF9800</color>
+    <color name="proximity_color">#4CAF50</color>
+
+    <!-- Status Colors -->
+    <color name="status_active">#4CAF50</color>
+    <color name="status_inactive">#757575</color>
+</resources>
